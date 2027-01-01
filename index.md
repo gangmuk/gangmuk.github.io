@@ -23,7 +23,7 @@ I am a final-year Ph.D. student in the Computer Science Department at the Univer
 </p>
 
 <p>
-I am broadly interested in distributed systems and networking. My current research focuses on making infrastructure more intelligent. By making it application-aware, I aim to improve application performance, reduce costs, and enhance reliability. I work on request-level resource scheduling for LLM inference serving and post-training. I have also worked on multi-cluster request routing for microservice applications and verification for cluster management systems.
+I build systems for LLM inference and RL post-training that learn online from live workloads, including LLM request routing, inference job scheduling and GPU capacity planning. I have also worked on multi-cluster request routing for microservices and verification for cluster management systems. <b>I am on the 2027 job market, looking for full-time industry roles.</b>
 </p>
 
 <p>
@@ -93,6 +93,13 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
 <div class="news-list" id="news-list">
 
   <div class="news-item">
+    <div class="news-date">Dec, 2026</div>
+    <div class="news-content">
+      New paper: <em><b>Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler</b></em>, from my internship at Microsoft Research. <a href="https://arxiv.org/abs/2612.41639">Paper</a>
+    </div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">Nov, 2026</div>
     <div class="news-content">
       New post: <a href="/koi/"><em><b>Koi: Evidence-Guided, Self-Calibrating Planning for Multi-Cloud, Heterogeneous LLM Inference Fleets</b></em></a>. The paper is out, and the code is open source! <a href="https://arxiv.org/abs/2610.24355">Paper</a> · <a href="https://github.com/Tandemn-Labs/tandemn-koi">Code</a>
@@ -109,7 +116,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   <div class="news-item">
     <div class="news-date">May, 2026</div>
     <div class="news-content">
-      My first Tandemn blog post has been release. Check it out! <a href="https://tandemn.com/blog/3">Your LLM Inference Cluster Is Probably Operating Suboptimally</a>.
+      My first Tandemn blog post has been released. Check it out! <a href="https://tandemn.com/blog/3">Your LLM Inference Cluster Is Probably Operating Suboptimally</a>.
     </div>
   </div>
 
@@ -130,7 +137,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   <div class="news-item">
     <div class="news-date">Jan, 2025</div>
     <div class="news-content">
-      Started the internship at Bytedance, Compute Infra team, Seattle. Cloud-native infrastructure for GenAI inference. (project <a href="https://github.com/vllm-project/aibrix">AIBrix</a>)
+      Started the internship at ByteDance, Compute Infra team, Seattle. Cloud-native infrastructure for GenAI inference. (project <a href="https://github.com/vllm-project/aibrix">AIBrix</a>)
     </div>
   </div>
 
@@ -251,7 +258,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   <div class="experience-item">
     <div class="experience-date">Aug 2025 - Sep 2026</div>
     <div class="experience-details">
-      <div class="experience-role"><a href="https://tandemn.com/">Tandemn</a>, Research engineer</div>
+      <div class="experience-role"><a href="https://tandemn.com/">Tandemn</a>, ML Infra Researcher</div>
       <!-- <div class="experience-company">Tandemn</div> -->
       <div class="experience-location">Remote</div>
     </div>
@@ -260,23 +267,23 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   <div class="experience-item">
     <div class="experience-date">Jan 2025 - Jun 2025</div>
     <div class="experience-details">
-      <div class="experience-role">Bytedance <a href="https://github.com/vllm-project/aibrix">AIBrix</a> Team, Research Intern</div>
+      <div class="experience-role">ByteDance <a href="https://github.com/vllm-project/aibrix">AIBrix</a> Team, Research Intern</div>
       <!-- <div class="experience-company"></div> -->
       <div class="experience-location">Bellevue, WA</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Jul 2021 - Apr 2022</div>
+    <div class="experience-date">Jun 2021 - Apr 2022</div>
     <div class="experience-details">
-      <div class="experience-role"><a href="https://rebellions.ai/">Rebellions</a>, Research Engineer</div>
+      <div class="experience-role"><a href="https://rebellions.ai/">Rebellions</a>, Software Engineer</div>
       <!-- <div class="experience-company">Rebellions</div> -->
       <div class="experience-location">Seongnam, Korea</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Jun 2018 - Aug 2018</div>
+    <div class="experience-date">Jul 2017 - Aug 2017</div>
     <div class="experience-details">
       <div class="experience-role">Ghent University <a href="https://media.idlab.ugent.be/">IDLab-MEDIA</a>, Research Intern</div>
       <!-- <div class="experience-company"></div> -->
@@ -323,6 +330,16 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
 </style>
 
 <div class="pub-list">
+  <div class="pub-item">
+    <div class="pub-venue">arXiv</div>
+    <div class="pub-details">
+      <div class="pub-title">Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler <span style="font-weight: normal; font-size: 0.9em;">[<a href="https://arxiv.org/abs/2612.41639">paper</a>]</span></div>
+      <div class="pub-authors"><ins>Gangmuk Lim</ins><sup>*</sup>, Aneesh Durg<sup>*</sup>, P. Brighten Godfrey, Christopher J. Rossbach, Aashaka Shah, Roshan Dathathri</div>
+      <div class="pub-conf-details">arXiv preprint arXiv:2612.41639, 2026.</div>
+      <div class="pub-note">(* co-first author)</div>
+    </div>
+  </div>
+
   <div class="pub-item">
     <div class="pub-venue">HotNets'26</div>
     <div class="pub-details">
@@ -402,7 +419,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
     <div class="pub-venue">ICDE'20</div>
     <div class="pub-details">
       <div class="pub-title">Approximate Quantiles for Data Center Telemetry Monitoring <span style="font-weight: normal; font-size: 0.9em;">(short paper)</span> <span style="font-weight: normal; font-size: 0.9em;">[<a href="https://arxiv.org/abs/1906.00228">paper</a>]</span></div>
-      <div class="pub-authors"><ins>Gangmuk Lim</ins>, Myeongjae Jeon, Stavros Volos, Mohamed Hassan, Ze Jin.</div>
+      <div class="pub-authors"><ins>Gangmuk Lim</ins>, Mohamed Hassan, Ze Jin, Stavros Volos, Myeongjae Jeon.</div>
       <!-- <div class="pub-conf-details">In Proceedings of the 36th IEEE International Conference on Data Engineering (ICDE'20), Dallas, Texas, April 2020.</div> -->
     </div>
   </div>

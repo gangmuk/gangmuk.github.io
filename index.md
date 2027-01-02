@@ -16,26 +16,43 @@ h3 {
   font-family: inherit;
   font-weight: bold;
 }
+.home,
+.home p,
+.home li {
+  font-size: 17px;
+}
+.profile-links a {
+  margin-right: 18px;
+  white-space: nowrap;
+}
+.profile-links svg {
+  width: 17px;
+  height: 17px;
+  margin-right: 6px;
+  vertical-align: -2px;
+}
 </style>
 
 <p>
-I am a final-year Ph.D. student in the Computer Science Department at the University of Illinois Urbana-Champaign, where I work with Professor <a href="https://pbg.cs.illinois.edu">Brighten Godfrey</a> and collaborate closely with Professor <a href="https://radhikam.web.illinois.edu/">Radhika Mittal</a>. Before that, I earned my B.S. and M.S. in Computer Science at UNIST, South Korea, working with Professor <a href="https://sites.google.com/site/myeongjae/">Myeongjae Jeon</a>.
+I am a final-year Ph.D. student in Computer Science at the University of Illinois Urbana-Champaign, working with Professor <a href="https://pbg.cs.illinois.edu">Brighten Godfrey</a>. I build systems for LLM inference and RL post-training that learn online from live workloads, including LLM request routing, inference job scheduling and GPU capacity planning.
 </p>
 
 <p>
-I build systems for LLM inference and RL post-training that learn online from live workloads, including LLM request routing, inference job scheduling and GPU capacity planning. I have also worked on multi-cluster request routing for microservices and verification for cluster management systems. <b>I am on the 2027 job market, looking for full-time industry roles.</b>
+I also work closely with Professor <a href="https://radhikam.web.illinois.edu/">Radhika Mittal</a> on multi-cluster request routing for microservices, and have worked on verification for cluster management systems. Before that, I earned my B.S. and M.S. in Computer Science at UNIST, South Korea, working with Professor <a href="https://sites.google.com/site/myeongjae/">Myeongjae Jeon</a> on GPU sharing for ML training.
 </p>
 
 <p>
-Most likely, you can find me on the 3rd floor of the Siebel Center for Computer Science in Urbana, IL, or at a cafe in Urbana-Champaign.
+<span style="font-weight: 600;">I am on the 2027 industry job market!</span> I am looking for full-time research and engineering roles in LLM inference, AI infrastructure and GPU cluster management.
 </p>
 
-<p>
- <a href="http://linkedin.com/in/gangmuk">LinkedIn</a>, <a href="http://github.com/gangmuk">GitHub</a>, <a href="http://gangmuk.github.io/cv.pdf">CV</a>
+<p class="profile-links">
+ <a href="/cv.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Resume</a>
+ <a href="https://www.linkedin.com/in/gangmuk"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+ <a href="https://github.com/gangmuk"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
 </p>
 
 
-## News!
+## News
 <style>
   .news-scroll-wrap {
     position: relative;
@@ -43,7 +60,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
     margin-top: 6px;
   }
   .news-list {
-    height: 260px;
+    height: 266px;
     overflow-y: scroll;
     padding: 6px 18px 0 0;
     margin-top: 0;
@@ -59,7 +76,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
     top: 0;
     right: 5px;
     width: 8px;
-    height: 260px;
+    height: 266px;
     background: #f3f3f3;
     border-radius: 8px;
     pointer-events: none;
@@ -102,21 +119,56 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   <div class="news-item">
     <div class="news-date">Nov, 2026</div>
     <div class="news-content">
-      New post: <a href="/koi/"><em><b>Koi: Evidence-Guided, Self-Calibrating Planning for Multi-Cloud, Heterogeneous LLM Inference Fleets</b></em></a>. The paper is out, and the code is open source! <a href="https://arxiv.org/abs/2610.24355">Paper</a> · <a href="https://github.com/Tandemn-Labs/tandemn-koi">Code</a>
+      New post: <a href="/koi/">how Koi plans LLM inference fleets</a>. The code is open source! <a href="https://github.com/Tandemn-Labs/tandemn-koi">Code</a>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Oct, 2026</div>
+    <div class="news-content">
+      New paper: <em><b>Koi: Evidence-Guided, Self-Calibrating Planning for Multi-Cloud, Heterogeneous LLM Inference Fleets</b></em>. <a href="https://arxiv.org/abs/2610.24355">Paper</a>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Sep, 2026</div>
+    <div class="news-content">
+      <em><b>The Cloud Should Adapt to Its Applications, Not the Other Way Around!</b></em> was accepted to <a href="https://conferences.sigcomm.org/hotnets/2026/program.html">HotNets '26</a>!
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Jun, 2026</div>
+    <div class="news-content">
+      New paper: <em><b>Lodestar: An Online-Learning LLM Inference Router</b></em>. <a href="https://arxiv.org/abs/2606.00946">Paper</a> · <a href="https://github.com/gangmuk/Lodestar">Code</a>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Jun, 2026</div>
+    <div class="news-content">
+      New Tandemn blog post: <a href="https://tandemn.com/blog/gangmuk-ep-3">Six LLM Cost Surprises</a>, on what drives the cost of LLM serving.
     </div>
   </div>
 
   <div class="news-item">
     <div class="news-date">May, 2026</div>
     <div class="news-content">
-      I will be interning at Microsoft Research in the RiSE group this summer!
+      Started my internship at Microsoft Research in the RiSE group.
     </div>
   </div>
 
   <div class="news-item">
-    <div class="news-date">May, 2026</div>
+    <div class="news-date">Apr, 2026</div>
     <div class="news-content">
-      My first Tandemn blog post has been released. Check it out! <a href="https://tandemn.com/blog/3">Your LLM Inference Cluster Is Probably Operating Suboptimally</a>.
+      New Tandemn blog post: <a href="https://tandemn.com/blog/gangmuk-ep-2">Optimizing LLM Inference</a>, a benchmark study of parallelism, GPU count and cost.
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Apr, 2026</div>
+    <div class="news-content">
+      My first Tandemn blog post: <a href="https://tandemn.com/blog/gangmuk-ep-1">Why LLM Clusters Underperform</a>.
     </div>
   </div>
 
@@ -216,21 +268,11 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
 
 <div style="margin-bottom: 40px;"></div>
 
-## Experiences
+## Industry Experience
 
 <style>
 .experience-item {
-  display: flex;
-  margin-bottom: 20px;
-}
-.experience-date {
-  min-width: 180px;
-  padding-right: 20px;
-  color: #000;
-  flex-shrink: 0;
-}
-.experience-details {
-  flex: 1;
+  margin-bottom: 22px;
 }
 .experience-role {
   color: #333;
@@ -242,57 +284,73 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   color: #666;
   font-style: italic;
 }
+.experience-org {
+  color: #000;
+  font-size: 1.08em;
+}
+.org-name {
+  font-weight: 600;
+}
+.experience-org > a, .experience-org > a:visited {
+  color: #000;
+}
+.experience-org > a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+.org-links {
+  color: #666;
+  margin-left: 0.5em;
+}
+.experience-summary {
+  color: #333;
+  margin-top: 2px;
+}
 </style>
 
 <div class="experience-list">
 
   <div class="experience-item">
-    <div class="experience-date">May 2026 - Aug 2026</div>
     <div class="experience-details">
-      <div class="experience-company">Microsoft Research <a href="https://www.microsoft.com/en-us/research/group/research-software-engineering-rise/">RiSE</a> Group, Research Intern</div>
-      <!-- <div class="experience-role">Research Intern</div> -->
-      <div class="experience-location">Redmond, WA</div>
+      <div class="experience-org"><span class="org-name">Microsoft Research</span>, <a href="https://www.microsoft.com/en-us/research/group/research-software-engineering-rise/">RiSE Group</a></div>
+      <div class="experience-location">Research Intern · Redmond, WA · May 2026 – Aug 2026</div>
+      <div class="experience-summary">Improved RL post-training goodput by predicting which rollouts will be useful training data and discarding the rest early. Reached target accuracy 1.60× faster on multi-turn agentic tasks.</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Aug 2025 - Sep 2026</div>
     <div class="experience-details">
-      <div class="experience-role"><a href="https://tandemn.com/">Tandemn</a>, ML Infra Researcher</div>
-      <!-- <div class="experience-company">Tandemn</div> -->
-      <div class="experience-location">Remote</div>
+      <div class="experience-org"><a class="org-name" href="https://tandemn.com/">Tandemn</a> <span class="org-links">Blog posts: <a href="https://tandemn.com/blog/gangmuk-ep-1" title="Why LLM Clusters Underperform">1</a>, <a href="https://tandemn.com/blog/gangmuk-ep-2" title="Optimizing LLM Inference">2</a>, <a href="https://tandemn.com/blog/gangmuk-ep-3" title="Six LLM Cost Surprises">3</a>, <a href="/koi/" title="How Koi plans LLM inference fleets">4</a></span></div>
+      <div class="experience-location">ML Infra Researcher · Remote · Aug 2025 – Sep 2026</div>
+      <div class="experience-summary">Built a self-calibrating planner that schedules LLM inference jobs across heterogeneous GPU clusters. 1.18× higher goodput at 20% lower cost per token on 104 GPUs.</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Jan 2025 - Jun 2025</div>
     <div class="experience-details">
-      <div class="experience-role">ByteDance <a href="https://github.com/vllm-project/aibrix">AIBrix</a> Team, Research Intern</div>
-      <!-- <div class="experience-company"></div> -->
-      <div class="experience-location">Bellevue, WA</div>
+      <div class="experience-org"><span class="org-name">ByteDance</span>, <a href="https://github.com/vllm-project/aibrix">AIBrix Team</a> (LLM compute infrastructure)</div>
+      <div class="experience-location">Research Intern · Bellevue, WA · Jan 2025 – Jun 2025</div>
+      <div class="experience-summary">Built an online-learning LLM request router that learns directly from live traffic. Cut time to first token by 1.41× on average. 14 merged pull requests to AIBrix.</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Jun 2021 - Apr 2022</div>
     <div class="experience-details">
-      <div class="experience-role"><a href="https://rebellions.ai/">Rebellions</a>, Software Engineer</div>
-      <!-- <div class="experience-company">Rebellions</div> -->
-      <div class="experience-location">Seongnam, Korea</div>
+      <div class="experience-org"><a class="org-name" href="https://rebellions.ai/">Rebellions</a></div>
+      <div class="experience-location">Software Engineer · Seongnam, Korea · Jun 2021 – Apr 2022</div>
+      <div class="experience-summary">Built the software stack connecting a deep learning runtime to an SoC emulator, and found 30 bugs in AI accelerator kernels.</div>
     </div>
   </div>
 
   <div class="experience-item">
-    <div class="experience-date">Jul 2017 - Aug 2017</div>
     <div class="experience-details">
-      <div class="experience-role">Ghent University <a href="https://media.idlab.ugent.be/">IDLab-MEDIA</a>, Research Intern</div>
-      <!-- <div class="experience-company"></div> -->
-      <div class="experience-location">Ghent, Belgium</div>
+      <div class="experience-org"><span class="org-name">Ghent University</span>, <a href="https://media.idlab.ugent.be/">IDLab-MEDIA</a></div>
+      <div class="experience-location">Research Intern · Ghent, Belgium · Jul 2017 – Aug 2017</div>
     </div>
   </div>
 </div>
 
-## Publication
+## Publications
 <style>
   .pub-item {
     display: flex;
@@ -309,11 +367,11 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
   .pub-details {
     flex: 1;
     font-family: Charter, Georgia, Helvetica, Arial, sans-serif;
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.5;
   }
   .pub-title {
-    font-size: 16px;
+    font-size: 17px;
   }
   .pub-authors {
     margin: 2px 0;
@@ -323,7 +381,7 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
     margin: 2px 0;
   }
   .pub-note {
-    font-size: 13px;
+    font-size: 14px;
     color: #666;
     margin-top: 1px;
   }
@@ -427,14 +485,16 @@ Most likely, you can find me on the 3rd floor of the Siebel Center for Computer 
 
 ## Other facts about me
 
+Most likely, you can find me on the 3rd floor of the Siebel Center for Computer Science in Urbana, IL, or at a cafe in Urbana-Champaign.
+
 ### Backpacking
 In the past, I enjoyed rather extreme backpacking trips, mostly solo trips. Extreme as in no plan, no reservation (hotel or transportation), just a backpack and taking a flight to a new place by myself, not knowing where to go other than the first city. It is like an unopened gift box. I did it intentionally to meet as many new and diverse people as possible and hidden gems in the world. And it definitely worked.
-This extreme style of traveling started from a solo backpacking that I made at 15 years old to Japan where I lost all the cashes I had and cried on a random street.
-The places I have been are from Japan, Thailand, India, Nepal, Myammar, Cambodia, Morroco, all Europe countries except for the north part, etc. 
+This extreme style of traveling started with a solo backpacking trip to Japan when I was 15, where I lost all the cash I had and cried on a random street.
+I have been to Japan, Thailand, India, Nepal, Myanmar, Cambodia, Morocco, most of Europe except the north, and more. 
 <br>
 
 ### Sports
-I love doing all different kinds of sports such as basketball, freediving, tennis, swimming, and more. So, half of my joints already have been gone...
+I love doing all different kinds of sports such as basketball, freediving, tennis, swimming, and more. Half of my joints are already gone...
 <br>
 
 ### Coffee
